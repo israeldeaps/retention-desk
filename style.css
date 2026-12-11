@@ -1,0 +1,23 @@
+
+:root { color-scheme:light; background:#eff5f6; color:#182744; font-family:system-ui,sans-serif; line-height:1.6 }
+* { box-sizing:border-box }
+body { margin:0 }
+header,footer { padding:1rem max(calc((100vw - 70rem)/2),1.25rem); background:#cee5e4 }
+header a { font-weight:bold; font-size:1.25rem }
+main { width:min(70rem, calc(100% - 2.5rem)); margin:clamp(2.5rem,7vw,6rem) auto }
+main:has(.checks) { max-width:47rem }
+h1 { font-size:clamp(2.35rem,6vw,4.5rem); line-height:1.05; margin:.2em 0 .4em; letter-spacing:-.035em }
+a { color:#195e6a; text-underline-offset:.18em }
+.intro { font-size:1.15rem; max-width:48ch }
+.section { color:#195e6a; font-weight:bold }
+.directory { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr)); gap:1.25rem }
+.directory section,aside { padding:1.25rem; background:#cee5e4; border-radius:.5rem }
+.directory h2 { margin:0 } .directory ul { padding-left:1.2rem }
+.checks { list-style:none; padding:0; margin:2rem 0 }
+.checks li { border-bottom:1px solid #cee5e4; padding:.9rem 0 }
+.checks label { display:flex; gap:.7rem; cursor:pointer }
+input { width:1.2rem; height:1.2rem; flex:none; accent-color:#195e6a }
+.notes label { display:block; font-weight:bold }
+textarea { width:100%; font:inherit; color:inherit; padding:.7rem; border:1px solid #195e6a; border-radius:.35rem }
+.notes p { font-size:.9rem }
+nav { margin:1.4rem 0 } aside { margin:1rem 0 }

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://israeldeaps.github.io/retention-desk/sitemap.xml
